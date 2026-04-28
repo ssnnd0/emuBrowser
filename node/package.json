@@ -24,7 +24,7 @@
     "mongoose": "^7.5.3",
     "node-fetch": "^3.3.2",
     "ws": "^8.14.2",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "@tomphttp/bare-server-node": "^2.0.1",
     "@titaniumnetwork-dev/ultraviolet": "^2.0.0",
     "uv": "^1.0.0"
